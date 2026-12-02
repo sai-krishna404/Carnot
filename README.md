@@ -2,6 +2,9 @@
 
 **Heat-induced DC fast-charging derating and queueing in UAE urban charging networks — a grey-box model, with canopy and time-shift interventions.**
 
+[![tests](https://github.com/sai-krishna404/Carnot/actions/workflows/tests.yml/badge.svg)](https://github.com/sai-krishna404/Carnot/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 This repository contains everything needed to regenerate every number, figure and table in
 `report/report.md`.
 
@@ -65,3 +68,7 @@ changes are required, only pointing `calibration.data_path` at the file.
 * Runtime ~145 s on a laptop CPU.
 * All assumptions that are not literature values are tagged `[A]` and varied in the uncertainty
   experiment.
+
+## License
+
+Released under the [MIT License](LICENSE).
